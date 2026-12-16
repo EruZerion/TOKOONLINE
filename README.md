@@ -81,7 +81,6 @@ routes/web.php
 
 Proyek ini masih dalam proses belajar, jadi beberapa hal belum lengkap:
 
-- Model `App\Models\Anggota` **belum ada** (baru controller dan view).
 - `v_Anggota/create.blade.php` masih memakai `route('kategori.store')`.
 - `LoginController` dan `BerandaController` masih kosong.
 - Nama folder view `v_Anggota` berbeda huruf besar/kecil dengan pemanggilan `v_anggota`
@@ -91,7 +90,7 @@ Daftar ini bisa ditutup satu per satu sebagai latihan berikutnya (lihat [Roadmap
 
 ## Roadmap
 
-- [ ] Tambah model `Anggota` + migrasi + seeder
+- [x] Tambah model `Anggota` (migrasi & seeder menyusul)
 - [ ] Lengkapi method `store`, `edit`, `update`, `destroy` di `AnggotaController`
 - [ ] Perbaiki konsistensi nama folder view (gunakan huruf kecil)
 - [ ] Implementasi login sederhana
